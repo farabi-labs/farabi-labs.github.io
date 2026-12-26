@@ -241,13 +241,18 @@ main:focus { outline: none; }
 
 /* ---------- Inner pages ---------- */
 .row { display: grid; gap: 1.5rem 3rem; margin: 0 var(--edge); padding: clamp(3rem, 5.5vw, 5.5rem) 0; border-top: 1px solid var(--line); }
-.row h2 { font-size: clamp(1.875rem, 3vw, 2.75rem); }
+.row h2, .direction h3 { font-size: clamp(1.875rem, 3vw, 2.75rem); }
 .row > div { display: grid; gap: 1.25rem; max-width: 44rem; font-size: 1.375rem; line-height: 1.45; }
 .row .big { font-size: clamp(1.75rem, 3.2vw, 3rem); letter-spacing: -0.015em; line-height: 1.2; }
 .row .big li { text-wrap: balance; padding: 0.35em 0; border-top: 1px solid var(--line); }
 .row .big li:first-child { padding-top: 0; border-top: 0; }
 .row .big li:last-child { padding-bottom: 0; }
 @media (min-width: 58rem) { .row { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); } }
+
+.direction header p { margin-top: 0.75rem; font-size: 1.125rem; color: var(--quiet); }
+.topics li { padding: 0.65em 0; border-top: 1px solid var(--line); }
+.topics li:last-child { padding-bottom: 0; }
+.topics strong { font-weight: 600; }
 
 /* The first row after a coloured band or an open block needs no rule above it */
 .row.first { border-top: 0; }
